@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module main</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title">main</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:///c:/users/tontsa/desktop/koulu/python-ryhmaprojekti/main.py">c:\users\tontsa\desktop\koulu\python-ryhmaprojekti\main.py</a></td></tr></table>
+    <p><span class="code">AutoAssari:&nbsp;autoliikkeen&nbsp;myyntiassistentti.<br>
+&nbsp;<br>
+Tekstipohjainen,&nbsp;interaktiivinen&nbsp;Python-sovellus,&nbsp;jolla&nbsp;voi&nbsp;selata<br>
+autovarastoa,&nbsp;hakea&nbsp;autoja,&nbsp;laskea&nbsp;rahoituksen&nbsp;kuukausierän,&nbsp;arvioida<br>
+vaihtoauton&nbsp;hinnan&nbsp;ja&nbsp;varata&nbsp;koeajon.<br>
+&nbsp;<br>
+Tekijä:&nbsp;Toni&nbsp;Toivanen<br>
+Käynnistys:&nbsp;python&nbsp;main.py</span></p>
+<p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-arvioi_vaihtoauto"><strong>arvioi_vaihtoauto</strong></a>()</dt><dd><span class="code">Antaa&nbsp;suuntaa-antavan&nbsp;hinta-arvion&nbsp;vaihtoautolle.<br>
+Arvo&nbsp;laskee&nbsp;15&nbsp;%&nbsp;vuodessa,&nbsp;ja&nbsp;jokainen&nbsp;ajettu&nbsp;kilometri&nbsp;vähentää&nbsp;3&nbsp;senttiä.</span></dd></dl>
+ <dl><dt><a name="-hae_autoja"><strong>hae_autoja</strong></a>(autot)</dt><dd><span class="code">Hakee&nbsp;autoja&nbsp;joko&nbsp;merkin&nbsp;tai&nbsp;hintahaarukan&nbsp;perusteella<br>
+ja&nbsp;tulostaa&nbsp;hakuehtoihin&nbsp;sopivat&nbsp;autot.</span></dd></dl>
+ <dl><dt><a name="-kysy_luku"><strong>kysy_luku</strong></a>(kehote, tyyppi=&lt;class 'float'&gt;)</dt><dd><span class="code">Kysyy&nbsp;käyttäjältä&nbsp;luvun&nbsp;ja&nbsp;toistaa&nbsp;kysymyksen,&nbsp;kunnes&nbsp;syöte&nbsp;on&nbsp;kelvollinen.<br>
+&nbsp;<br>
+Parametrit:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;kehote:&nbsp;teksti,&nbsp;joka&nbsp;näytetään&nbsp;käyttäjälle<br>
+&nbsp;&nbsp;&nbsp;&nbsp;tyyppi:&nbsp;float&nbsp;(desimaaliluku)&nbsp;tai&nbsp;int&nbsp;(kokonaisluku)<br>
+Palauttaa:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;käyttäjän&nbsp;antaman&nbsp;luvun</span></dd></dl>
+ <dl><dt><a name="-laske_kuukausiera"><strong>laske_kuukausiera</strong></a>(lainasumma, vuosikorko, kuukaudet)</dt><dd><span class="code">Laskee&nbsp;lainan&nbsp;kuukausierän&nbsp;annuiteettikaavalla.<br>
+&nbsp;<br>
+Parametrit:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;lainasumma:&nbsp;lainattava&nbsp;summa&nbsp;euroina<br>
+&nbsp;&nbsp;&nbsp;&nbsp;vuosikorko:&nbsp;vuosikorko&nbsp;prosentteina&nbsp;(esim.&nbsp;4.9)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;kuukaudet:&nbsp;laina-aika&nbsp;kuukausina<br>
+Palauttaa:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;kuukausierän&nbsp;kahden&nbsp;desimaalin&nbsp;tarkkuudella</span></dd></dl>
+ <dl><dt><a name="-main"><strong>main</strong></a>()</dt><dd><span class="code">Pääohjelma:&nbsp;näyttää&nbsp;valikon&nbsp;while-silmukassa,&nbsp;kunnes&nbsp;käyttäjä&nbsp;lopettaa.</span></dd></dl>
+ <dl><dt><a name="-nayta_autovarasto"><strong>nayta_autovarasto</strong></a>(autot)</dt><dd><span class="code">Listaa&nbsp;kaikki&nbsp;varaston&nbsp;autot&nbsp;for-silmukalla.</span></dd></dl>
+ <dl><dt><a name="-nayta_valikko"><strong>nayta_valikko</strong></a>()</dt><dd><span class="code">Tulostaa&nbsp;ohjelman&nbsp;päävalikon.</span></dd></dl>
+ <dl><dt><a name="-rahoituslaskuri"><strong>rahoituslaskuri</strong></a>()</dt><dd><span class="code">Kysyy&nbsp;rahoituksen&nbsp;tiedot&nbsp;käyttäjältä&nbsp;ja&nbsp;tulostaa&nbsp;kuukausierän.</span></dd></dl>
+ <dl><dt><a name="-tulosta_auto"><strong>tulosta_auto</strong></a>(numero, auto)</dt><dd><span class="code">Tulostaa&nbsp;yhden&nbsp;auton&nbsp;tiedot&nbsp;yhdelle&nbsp;riville&nbsp;numeroituna.</span></dd></dl>
+ <dl><dt><a name="-varaa_koeajo"><strong>varaa_koeajo</strong></a>(autot)</dt><dd><span class="code">Varaa&nbsp;koeajon&nbsp;valitulle&nbsp;autolle&nbsp;ja&nbsp;tallentaa&nbsp;varauksen&nbsp;tiedostoon.</span></dd></dl>
+</td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+    
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>KOEAJOTIEDOSTO</strong> = 'koeajot.txt'<br>
+<strong>autovarasto</strong> = [{'hinta': 18900, 'km': 65000, 'malli': 'Corolla', 'merkki': 'Toyota', 'vuosi': 2020}, {'hinta': 16500, 'km': 98000, 'malli': 'Octavia', 'merkki': 'Skoda', 'vuosi': 2019}, {'hinta': 22400, 'km': 42000, 'malli': 'Golf', 'merkki': 'Volkswagen', 'vuosi': 2021}, {'hinta': 19900, 'km': 135000, 'malli': 'V60', 'merkki': 'Volvo', 'vuosi': 2018}, {'hinta': 26900, 'km': 30000, 'malli': 'Niro', 'merkki': 'Kia', 'vuosi': 2022}, {'hinta': 27500, 'km': 88000, 'malli': 'RAV4', 'merkki': 'Toyota', 'vuosi': 2019}]</td></tr></table>
+</body></html>
