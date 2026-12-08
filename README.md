@@ -41,7 +41,7 @@ Ohjelma näyttää päävalikon, josta käyttäjä valitsee toiminnon:
   docstringit, joista luodaan PyDoc-dokumentti
 
 ## Suunnittelu
-(Vuokaavio tulee tähän)
+![AutoAssarin vuokaavio](vuokaavio.png)
 
 ## Käynnistysohje
 1. Asenna Python 3 osoitteesta https://www.python.org
