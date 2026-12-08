@@ -52,7 +52,7 @@ Ohjelma näyttää päävalikon, josta käyttäjä valitsee toiminnon:
    ```
 
 ## Videodemo
-
+[Katso videodemo YouTubessa](https://youtu.be/XpkIrnqymTo)
 ## Dokumentaatio
 
 PyDoc-dokumentti: [main.html](main.html)
